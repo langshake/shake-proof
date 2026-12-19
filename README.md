@@ -206,7 +206,8 @@ LangshakeIt is the easiest way to make your website AI- and LLM-friendly by extr
 - Outputs **per-page JSON** files (with checksums) and a global `.well-known/llm.json` index
 - Automatically calculates and embeds a **Merkle root** to ensure integrity
 - Supports **optional LLM context** via `llm_context.json` (e.g., ethical principles, usage notes)
-- Includes smart caching and auto-detection of your site's public base URL
+- Writes an **`llms.txt`** so AI tools that look for it find your pages and modules
+- Only rewrites changed files, auto-detects your site's public base URL, and offers `langshakeit verify --strict` for CI
 
 ## Get Involved
 
