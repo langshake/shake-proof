@@ -1,7 +1,7 @@
 # 📊 LangShake vs Traditional Crawling Report
 
 **Domain:** `https://xevi.work`  
-**Total Pages Crawled:** `8`  
+**Total Pages Crawled:** `10`  
 **Schemas Match:** ✅ Yes  
 **Merkle Roots Match:** ✅ Yes  
 **LangShake Merkle Root Valid:** ✅  
@@ -13,15 +13,15 @@
 
 | Metric                        | LangShake             | Traditional Crawling   | Diff / Savings            |
 |------------------------------|------------------------|-------------------------|----------------------------|
-| ⏱️ Total Duration            | 967ms                | 6.52s (6521ms)               | **~6.7x faster**             |
-| 🧠 CPU Time (User+System)    | 45.83 ms             | 414.47 ms             | **~89% less CPU used**     |
-| 💾 Peak Memory (RSS)         | 91.2 MB               | 108.1 MB               | **~16% less RAM used**     |
-| 🌐 Total Downloaded Data     | 24.6 kB               | 642.9 kB               | **~96% less data**         |
-| 🌐 Requests Made             | 9                     | 8                      | Similar                    |
-| 🚀 Avg Request Time          | 409ms                | 2.80s (2802ms)               | **~85% faster per request**|
-| 📦 Download RPS              | 9.31 req/s            | 1.23 req/s             | **~7.6x faster**             |
+| ⏱️ Total Duration            | 392ms                | 980ms               | **~2.5x faster**             |
+| 🧠 CPU Time (User+System)    | 25.78 ms             | 368.87 ms             | **~93% less CPU used**     |
+| 💾 Peak Memory (RSS)         | 91.2 MB               | 127.8 MB               | **~29% less RAM used**     |
+| 🌐 Total Downloaded Data     | 51.8 kB               | 1.1 MB               | **~95% less data**         |
+| 🌐 Requests Made             | 11                     | 10                      | Similar                    |
+| 🚀 Avg Request Time          | 130ms                | 386ms               | **~66% faster per request**|
+| 📦 Download RPS              | 28.06 req/s            | 10.20 req/s             | **~2.8x faster**             |
 | 🧵 Max Concurrency           | 5               | 5               | Same |
-| 📊 Status Codes              | 200: 9          | 200: 8           | - |
+| 📊 Status Codes              | 200: 11          | 200: 10           | - |
 | ❌ Errors Encountered        | 0                     | 0                      | ✅ Stable on both sides    |
 | ✅ Schemas Match             | ✅ All Match           | ✅ All Match            | ✅ Equivalent Accuracy     |
 
@@ -31,14 +31,16 @@
 
 | Page URL | Checksum Match | LangShake Checksum | Traditional Checksum |
 |----------|----------------|--------------------|-----------------------|
-| [https://xevi.work/about](https://xevi.work/about) | ✅ | `305925da57862765226d286dbb2b7c23034d7e3cade0f7564883678c6a4843e1` | `305925da57862765226d286dbb2b7c23034d7e3cade0f7564883678c6a4843e1` |
-| [https://xevi.work/blog](https://xevi.work/blog) | ✅ | `1b8a1e84323fbffc0aef4e7aad6ea52cf37407cbac2e2606b1b35851b535b96f` | `1b8a1e84323fbffc0aef4e7aad6ea52cf37407cbac2e2606b1b35851b535b96f` |
-| [https://xevi.work/blog/speech-international-tech-submit](https://xevi.work/blog/speech-international-tech-submit) | ✅ | `0e28f16239b5aaacef21c0214fa3cd82e21d8c5038833ba07e97c0222c68b23d` | `0e28f16239b5aaacef21c0214fa3cd82e21d8c5038833ba07e97c0222c68b23d` |
-| [https://xevi.work](https://xevi.work) | ✅ | `d331a28b4568528974860d703cde8b1dac5275e82449ece217c51e4b6882eee4` | `d331a28b4568528974860d703cde8b1dac5275e82449ece217c51e4b6882eee4` |
-| [https://xevi.work/podcast](https://xevi.work/podcast) | ✅ | `062446b963d1ff5d2641899148744ccdd7eaaca6d31c0bf2134d81ca5068f9ec` | `062446b963d1ff5d2641899148744ccdd7eaaca6d31c0bf2134d81ca5068f9ec` |
-| [https://xevi.work/work](https://xevi.work/work) | ✅ | `3a4c65f50c54b40b1f6f0b88744837e4f2a1dbfa76c4726f95964ff21e9fb992` | `3a4c65f50c54b40b1f6f0b88744837e4f2a1dbfa76c4726f95964ff21e9fb992` |
-| [https://xevi.work/work/nftool-gas-analysis](https://xevi.work/work/nftool-gas-analysis) | ✅ | `f0f19d9d71a2a300fc97256830bf4a1a4a2932d1f7de614a75afb8b65023a17f` | `f0f19d9d71a2a300fc97256830bf4a1a4a2932d1f7de614a75afb8b65023a17f` |
-| [https://xevi.work/work/recognize-any-artwork-ai](https://xevi.work/work/recognize-any-artwork-ai) | ✅ | `57aa8d2a3798b9dd2119e76417057ae45587171176f9bd565a3c1f03f177e606` | `57aa8d2a3798b9dd2119e76417057ae45587171176f9bd565a3c1f03f177e606` |
+| [https://xevi.work/about/](https://xevi.work/about/) | ✅ | `780b526fd7b057387dd8268614865c2bea2c0d1d8aeaa20aa3710307d652afe6` | `780b526fd7b057387dd8268614865c2bea2c0d1d8aeaa20aa3710307d652afe6` |
+| [https://xevi.work/blog/](https://xevi.work/blog/) | ✅ | `2dfd6c0dca9bb94510c728af7adea1f6ed9e068c1b82b718486148a11e11cedd` | `2dfd6c0dca9bb94510c728af7adea1f6ed9e068c1b82b718486148a11e11cedd` |
+| [https://xevi.work/blog/langshake-benchmark/](https://xevi.work/blog/langshake-benchmark/) | ✅ | `5f6219a5586e50c1a0b3aec5102420a3fc33125c75ba8363c426127194811f61` | `5f6219a5586e50c1a0b3aec5102420a3fc33125c75ba8363c426127194811f61` |
+| [https://xevi.work/blog/nftool-gas-analysis/](https://xevi.work/blog/nftool-gas-analysis/) | ✅ | `b24a357bbb304ca5f8fd35303cac2bc3c4c5cce54f5693a09748fd5a015c4ec1` | `b24a357bbb304ca5f8fd35303cac2bc3c4c5cce54f5693a09748fd5a015c4ec1` |
+| [https://xevi.work/blog/recognize-any-artwork-ai/](https://xevi.work/blog/recognize-any-artwork-ai/) | ✅ | `b741cfc12386a3b76887a0e0f100c185bf01c11a522e7278cae8fb1171a146ca` | `b741cfc12386a3b76887a0e0f100c185bf01c11a522e7278cae8fb1171a146ca` |
+| [https://xevi.work/blog/speech-international-tech-submit/](https://xevi.work/blog/speech-international-tech-submit/) | ✅ | `455bc50433a4b41b2c249b858ada6e2545c261e42cd6b77997d08bc563162999` | `455bc50433a4b41b2c249b858ada6e2545c261e42cd6b77997d08bc563162999` |
+| [https://xevi.work/blog/when-ai-changes-the-rules/](https://xevi.work/blog/when-ai-changes-the-rules/) | ✅ | `e4df3297839f68998857eaf2935f99e2770a5392508628e1a4281fbf27694b72` | `e4df3297839f68998857eaf2935f99e2770a5392508628e1a4281fbf27694b72` |
+| [https://xevi.work/blog/zenbot-three-ai-minds/](https://xevi.work/blog/zenbot-three-ai-minds/) | ✅ | `77b941ac190ac7de096612a01b15fa98a7c79ee6d3cc43abf322c167f55310b3` | `77b941ac190ac7de096612a01b15fa98a7c79ee6d3cc43abf322c167f55310b3` |
+| [https://xevi.work/](https://xevi.work/) | ✅ | `fa5815afc36e8c7f017d26c40b54ad80f3ac09d8607b08eabd63427a424c8074` | `fa5815afc36e8c7f017d26c40b54ad80f3ac09d8607b08eabd63427a424c8074` |
+| [https://xevi.work/podcast/](https://xevi.work/podcast/) | ✅ | `5c8c086388fb8a4ca96b91394c3c38b219921971f4aaff68053ce1a5c3469123` | `5c8c086388fb8a4ca96b91394c3c38b219921971f4aaff68053ce1a5c3469123` |
 
 ---
 
@@ -46,8 +48,8 @@
 
 ```json
 {
-  "LangShake": "00128a62d223c3f2f588fa844e1edb2fa450bc22f59e2fdafe151f97a4766963",
-  "Traditional": "00128a62d223c3f2f588fa844e1edb2fa450bc22f59e2fdafe151f97a4766963",
-  "LlmJson": "00128a62d223c3f2f588fa844e1edb2fa450bc22f59e2fdafe151f97a4766963"
+  "LangShake": "856ec101ea3ef47f031c780f46f63f2ec31c076deb7d1f313e971a86cf3b83e0",
+  "Traditional": "856ec101ea3ef47f031c780f46f63f2ec31c076deb7d1f313e971a86cf3b83e0",
+  "LlmJson": "856ec101ea3ef47f031c780f46f63f2ec31c076deb7d1f313e971a86cf3b83e0"
 }
 ``` 
