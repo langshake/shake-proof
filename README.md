@@ -41,6 +41,8 @@ This CLI measures:
 
 ## Installation
 
+Shakeproof needs Node.js 20.18.1 or newer.
+
 ```bash
 git clone https://github.com/langshake/shake-proof
 cd shake-proof

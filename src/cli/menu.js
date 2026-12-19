@@ -105,7 +105,17 @@ async function promptUser() {
       }
     }
   ];
-  const answers = await inquirer.prompt(questions);
+  let answers;
+  try {
+    answers = await inquirer.prompt(questions);
+  } catch (err) {
+    // Reason: inquirer 10+ throws ExitPromptError on Ctrl+C or closed input instead of exiting.
+    if (err?.name === 'ExitPromptError') {
+      console.log('\nCancelled.');
+      process.exit(130);
+    }
+    throw err;
+  }
   answers.concurrency = parseInt(answers.concurrency, 10) || 5;
   if (answers.maxPages) answers.maxPages = parseInt(answers.maxPages, 10);
   return answers;

@@ -10,16 +10,16 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "axios": "^1.12.0",
-    "cheerio": "^1.0.0",
-    "filesize": "^10.1.6",
-    "handlebars": "^4.7.8",
-    "inquirer": "^9.2.16",
+    "axios": "^1.22.0",
+    "cheerio": "^1.2.0",
+    "filesize": "^11.0.38",
+    "handlebars": "^4.7.10",
+    "inquirer": "^14.3.2",
     "minimist": "^1.2.8",
-    "p-limit": "^4.0.0",
-    "prettier": "^3.5.3",
-    "pretty-ms": "^9.2.0",
-    "selenium-webdriver": "^4.32.0"
+    "p-limit": "^7.3.3",
+    "prettier": "^3.10.3",
+    "pretty-ms": "^9.3.1",
+    "selenium-webdriver": "^4.46.0"
   },
   "devDependencies": {
     "eslint": "^9.26.0",
@@ -28,5 +28,8 @@
   "type": "module",
   "bin": {
     "shakeproof": "./src/cli/menu.js"
+  },
+  "engines": {
+    "node": ">=20.18.1"
   }
 }
